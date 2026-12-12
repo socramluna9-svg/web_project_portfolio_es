@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portafolio profesional de desarrollo web frontend de Marco Antonio Perez Luna"
+    />
+    <title>Portafolio | Marco Antonio Perez Luna</title>
+    <link rel="stylesheet" href="./pages/index.css" />
+  </head>
+  <body class="page">
+    <!-- Manchas de luz decorativas del fondo -->
+    <div class="page__glow" aria-hidden="true"></div>
+
+    <div class="page__container">
+      <main class="content">
+        <!-- SECCIÓN PERFIL -->
+        <section class="profile" aria-label="Información de perfil">
+          <div class="profile__info">
+            <h1 class="profile__title">Marco Antonio Perez Luna</h1>
+            <p class="profile__subtitle">
+              Desarrollador Web Frontend
+              <span class="profile__separator" aria-hidden="true">|</span>
+              HTML, CSS, Git &amp; Figma
+            </p>
+            <p class="profile__description">
+              Desarrollador web con experiencia práctica creando interfaces
+              limpias y responsivas con HTML, CSS y metodología BEM. Enfocado
+              en construir código claro, semántico y adaptable a cualquier
+              dispositivo, cuidando cada detalle visual desde el diseño en
+              Figma hasta el despliegue final.
+            </p>
+            <ul class="profile__links">
+              <li class="profile__link-item">
+                <a
+                  href="./assets/cv.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="profile__link"
+                >
+                  Descargar CV
+                </a>
+              </li>
+              <li class="profile__link-item">
+                <a
+                  href="https://github.com/socramluna9-svg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="profile__link"
+                >
+                  Enlace a GitHub
+                </a>
+              </li>
+              <li class="profile__link-item">
+                <a href="#contact" class="profile__link">Hablemos</a>
+              </li>
+            </ul>
+          </div>
+
+          <img
+            src="./images/perfilmarcooptimiza.jpg"
+            alt="Foto de perfil de Marco Antonio Perez Luna"
+            class="profile__avatar"
+          />
+        </section>
+
+        <!-- SECCIÓN HABILIDADES Y HERRAMIENTAS -->
+        <section class="skills" id="skills">
+          <h2 class="skills__title">Habilidades y herramientas</h2>
+          <ul class="skills__list">
+            <li class="skills__item">
+              <img
+                src="./images/icon-htmlgr.svg"
+                alt="HTML5"
+                class="skills__icon"
+              />
+            </li>
+            <li class="skills__item">
+              <img
+                src="./images/icon-css.svg"
+                alt="CSS3"
+                class="skills__icon"
+              />
+            </li>
+            <li class="skills__item">
+              <img
+                src="./images/icon-js.svg"
+                alt="JavaScript"
+                class="skills__icon"
+              />
+            </li>
+            <li class="skills__item">
+              <img
+                src="./images/icon-git.svg"
+                alt="Git"
+                class="skills__icon"
+              />
+            </li>
+            <li class="skills__item">
+              <img
+                src="./images/icon-github.svg"
+                alt="GitHub"
+                class="skills__icon"
+              />
+            </li>
+            <li class="skills__item">
+              <img
+                src="./images/icon-chatgpt.svg"
+                alt="ChatGPT"
+                class="skills__icon"
+              />
+            </li>
+          </ul>
+        </section>
+
+        <!-- SECCIÓN PROYECTOS DESTACADOS -->
+        <section class="projects" id="projects">
+          <h2 class="projects__title">Proyectos destacados</h2>
+          <div class="projects__grid">
+            <!-- Tarjeta 1: Página web de una cafetería -->
+            <article class="card">
+              <div class="card__image-wrapper">
+                <img
+                  src="./images/cafetteriatriple.png"
+                  alt="Vista previa de la página web de una cafetería"
+                  class="card__image"
+                />
+                <div class="card__overlay">
+                  <ul class="card__tech-list">
+                    <li class="card__tech-item">
+                      <img
+                        src="./images/icon-htmlpeq.svg"
+                        alt="HTML5"
+                        class="card__tech-icon"
+                      />
+                    </li>
+                    <li class="card__tech-item">
+                      <img
+                        src="./images/icon-csspeq.svg"
+                        alt="CSS3"
+                        class="card__tech-icon"
+                      />
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="card__content">
+                <h3 class="card__title">Página web de una cafetería</h3>
+                <p class="card__description">
+                  Desarrollo de una landing page responsiva para una cafetería
+                  siguiendo un brief de diseño. Incluye estructura semántica,
+                  maquetación con Flexbox, creación de secciones nuevas y un
+                  formulario de contacto funcional. Logré implementar desde cero
+                  el diseño completo de la página, organizar el proyecto con
+                  buenas prácticas y publicar la versión final utilizando
+                  GitHub Pages.
+                </p>
+                <div class="card__links">
+                  <a
+                    href="https://socramluna9-svg.github.io/web_project_coffeeshop_es/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    Demo en vivo
+                  </a>
+                  <a
+                    href="https://github.com/socramluna9-svg/web_project_coffeeshop_es"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tarjeta 2: Mi proyecto -->
+            <article class="card">
+              <div class="card__image-wrapper card__image-wrapper_theme_placeholder">
+                <div class="card__placeholder-badge" aria-hidden="true">
+                  &lt;/&gt;
+                </div>
+                <div class="card__overlay">
+                  <ul class="card__tech-list">
+                    <li class="card__tech-item">
+                      <img
+                        src="./images/icon-jspe.svg"
+                        alt="JavaScript"
+                        class="card__tech-icon"
+                      />
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="card__content">
+                <h3 class="card__title">Mi proyecto</h3>
+                <p class="card__description">Descripción del proyecto</p>
+                <div class="card__links">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    Demo en vivo
+                  </a>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__link"
+                  >
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <!-- PIE DE PÁGINA -->
+      <footer class="footer" id="contact">
+        <h2 class="footer__title">Contacto</h2>
+        <a href="mailto:socramluna9@gmail.com" class="footer__email">
+          socramluna9@gmail.com
+        </a>
+        <ul class="footer__socials">
+          <li class="footer__social-item">
+            <a
+              href="https://www.linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__social-link"
+              aria-label="LinkedIn"
+            >
+              <img
+                src="./images/icon-linkedin.svg"
+                alt="LinkedIn"
+                class="footer__social-icon"
+              />
+            </a>
+          </li>
+          <li class="footer__social-item">
+            <a
+              href="https://www.facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__social-link"
+              aria-label="Facebook"
+            >
+              <img
+                src="./images/icon-facebook.svg"
+                alt="Facebook"
+                class="footer__social-icon"
+              />
+            </a>
+          </li>
+          <li class="footer__social-item">
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__social-link"
+              aria-label="Instagram"
+            >
+              <img
+                src="./images/icon-instagram.svg"
+                alt="Instagram"
+                class="footer__social-icon"
+              />
+            </a>
+          </li>
+          <li class="footer__social-item">
+            <a
+              href="https://x.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__social-link"
+              aria-label="X"
+            >
+              <img
+                src="./images/icon-twitter.svg"
+                alt="X"
+                class="footer__social-icon"
+              />
+            </a>
+          </li>
+        </ul>
+      </footer>
+    </div>
+  </body>
+</html>
