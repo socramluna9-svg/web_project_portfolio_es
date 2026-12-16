@@ -1,0 +1,55 @@
+.page {
+  position: relative;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #0b0b0d;
+  color: #ffffff;
+  font-family: "Open Sans", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.page__glow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      circle 420px at 78% 12%,
+      rgba(109, 109, 255, 0.28),
+      transparent 70%
+    ),
+    radial-gradient(
+      circle 520px at 42% 58%,
+      rgba(109, 109, 255, 0.22),
+      transparent 72%
+    ),
+    radial-gradient(
+      circle 380px at 50% 94%,
+      rgba(109, 109, 255, 0.25),
+      transparent 70%
+    );
+}
+
+
+.page__container {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 96px 120px 64px;
+  box-sizing: border-box;
+}
+@media screen and (max-width: 1024px) {
+  .page__container {
+    padding: 64px 40px 48px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .page__container {
+    padding: 40px 16px 40px;
+  }
+}

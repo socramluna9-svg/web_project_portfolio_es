@@ -1,0 +1,16 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+@media screen and (max-width: 768px) {
+  .content {
+    gap: 56px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .content {
+    gap: 48px;
+  }
+}

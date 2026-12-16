@@ -1,0 +1,32 @@
+.projects {
+  display: flex;
+  flex-direction: column;
+}
+
+.projects__title {
+  margin: 0 0 32px;
+  font-family: "Archivo Black", Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+@media screen and (max-width: 768px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .projects__title {
+    margin-bottom: 24px;
+    font-size: 24px;
+  }
+}
